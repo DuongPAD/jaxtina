@@ -8,11 +8,21 @@ Bộ tài liệu này dùng để bóc tách khối lượng công việc phát 
 
 ## Cách dùng bộ tài liệu
 
-1. Đọc [Tổng quan scope LMS](./01_scope-overview.md) để nắm các khối nghiệp vụ lớn.
-2. Đọc [Bóc tách theo chiều dọc](./02_vertical-estimation.md) để nhìn theo từng nhóm sản phẩm hoặc portal.
-3. Đọc [Bóc tách theo chiều ngang](./03_horizontal-delivery-breakdown.md) để nhìn theo discipline.
-4. Đọc [Ma trận estimate kết hợp](./04_hybrid-estimation-matrix.md) để quy đổi thành effort thực tế.
-5. Đọc [Nguyên tắc estimate](./05_estimation-guidelines.md) trước khi chốt man-month và giá.
+1. Đọc [Tracking and next steps](./00_tracking-and-next-steps.md) để biết trạng thái hiện tại và bước tiếp theo.
+2. Đọc [Tổng quan scope LMS](./01_scope-overview.md) để nắm các khối nghiệp vụ lớn.
+3. Đọc [Bóc tách theo chiều dọc](./02_vertical-estimation.md) để nhìn theo từng nhóm sản phẩm hoặc portal.
+4. Đọc [Bóc tách theo chiều ngang](./03_horizontal-delivery-breakdown.md) để nhìn theo discipline.
+5. Đọc [Ma trận estimate kết hợp](./04_hybrid-estimation-matrix.md) để quy đổi thành effort thực tế.
+6. Đọc [Nguyên tắc estimate](./05_estimation-guidelines.md) trước khi chốt man-month và giá.
+7. Khi bóc sâu từng scope, xem trong folder [details](./details/README.md).
+
+## Cấu trúc thư mục
+
+- `estimate-lms/`
+  - Các file khung, nguyên tắc và tracking tổng
+- `estimate-lms/details/`
+  - Các file bóc sâu theo từng scope/module
+  - Mỗi scope nên có một file riêng để dễ theo dõi và estimate
 
 ## Kết luận làm việc
 
