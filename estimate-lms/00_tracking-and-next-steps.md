@@ -34,6 +34,7 @@ Tài liệu này là điểm bắt đầu để BA, PM và team delivery cùng n
 | Bóc chi tiết Assignment & Assessment | Ready for estimation | Đã có scope nghiệp vụ và module con/epic |
 | Gán effort sơ bộ cho Assignment & Assessment | Estimated | Đã có estimate sơ bộ theo module x discipline |
 | Bóc chi tiết Course / Class / Lesson Structure | Estimated | Đã có scope, modules, hybrid breakdown và estimate sơ bộ |
+| Bóc chi tiết Learning Progress & Dashboard | Estimated | Đã có scope, modules, hybrid breakdown và estimate sơ bộ |
 
 ## 4. Quyết định đã chốt
 
@@ -169,6 +170,10 @@ Tài liệu liên quan:
 - [Course / Class / Lesson modules](./details/course-class-lesson/11_modules.md)
 - [Course / Class / Lesson hybrid breakdown](./details/course-class-lesson/12_hybrid-breakdown.md)
 - [Course / Class / Lesson initial estimate](./details/course-class-lesson/13_initial-estimate.md)
+- [Learning Progress & Dashboard scope](./details/learning-progress-dashboard/14_scope.md)
+- [Learning Progress & Dashboard modules](./details/learning-progress-dashboard/15_modules.md)
+- [Learning Progress & Dashboard hybrid breakdown](./details/learning-progress-dashboard/16_hybrid-breakdown.md)
+- [Learning Progress & Dashboard initial estimate](./details/learning-progress-dashboard/17_initial-estimate.md)
 
 ## 6. Thứ tự bóc tách khuyến nghị
 

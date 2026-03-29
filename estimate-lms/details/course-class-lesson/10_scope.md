@@ -66,7 +66,7 @@ Ví dụ:
 
 Ở cấp này thường chứa:
 
-- syllabus,
+- giáo trình,
 - danh sách lesson/unit,
 - học liệu,
 - rule áp dụng bài tập/đánh giá.
