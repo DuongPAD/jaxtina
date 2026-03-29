@@ -285,5 +285,5 @@ Bước tiếp theo nên là:
 
 Tài liệu liên quan:
 
-- [Assignment & Assessment scope](./06_assignment-assessment-scope.md)
-- [Tracking and next steps](../00_tracking-and-next-steps.md)
+- [Assignment & Assessment scope](./06_scope.md)
+- [Tracking and next steps](../../00_tracking-and-next-steps.md)

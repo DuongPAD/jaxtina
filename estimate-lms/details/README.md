@@ -1,10 +1,11 @@
 # Details Folder
 
-Folder này chứa các tài liệu bóc tách chi tiết theo từng scope hoặc module của LMS.
+Folder này chứa các tài liệu bóc tách chi tiết theo từng vertical hoặc module lớn của LMS.
 
 ## Nguyên tắc tổ chức
 
-- Mỗi scope lớn có một file riêng.
+- Mỗi vertical lớn có một folder riêng.
+- Trong mỗi folder, các file nên đi theo đúng tiến trình bóc tách.
 - Trong mỗi file, ưu tiên đi theo trình tự:
   1. Mục tiêu nghiệp vụ
   2. Actor
@@ -15,4 +16,5 @@ Folder này chứa các tài liệu bóc tách chi tiết theo từng scope ho�
 
 ## Danh sách hiện tại
 
-- [06. Assignment & Assessment scope](./06_assignment-assessment-scope.md)
+- [Assignment & Assessment](./assignment-assessment/README.md)
+- [Course / Class / Lesson Structure](./course-class-lesson/README.md)

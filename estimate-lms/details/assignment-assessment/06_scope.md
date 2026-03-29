@@ -213,5 +213,5 @@ Bước tiếp theo nên là:
 
 Tài liệu liên quan:
 
-- [Tracking and next steps](../00_tracking-and-next-steps.md)
-- [Ma trận estimate kết hợp](../04_hybrid-estimation-matrix.md)
+- [Tracking and next steps](../../00_tracking-and-next-steps.md)
+- [Ma trận estimate kết hợp](../../04_hybrid-estimation-matrix.md)

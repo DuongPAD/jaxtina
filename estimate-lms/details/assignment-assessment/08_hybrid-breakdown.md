@@ -378,5 +378,5 @@ Bước tiếp theo nên là:
 
 Tài liệu liên quan:
 
-- [Assignment & Assessment modules](./07_assignment-assessment-modules.md)
-- [Tracking and next steps](../00_tracking-and-next-steps.md)
+- [Assignment & Assessment modules](./07_modules.md)
+- [Tracking and next steps](../../00_tracking-and-next-steps.md)

@@ -33,6 +33,7 @@ Tài liệu này là điểm bắt đầu để BA, PM và team delivery cùng n
 | Chọn module ưu tiên bóc sâu đầu tiên | Done | Chọn `Assignment & Assessment` |
 | Bóc chi tiết Assignment & Assessment | Ready for estimation | Đã có scope nghiệp vụ và module con/epic |
 | Gán effort sơ bộ cho Assignment & Assessment | Estimated | Đã có estimate sơ bộ theo module x discipline |
+| Bóc chi tiết Course / Class / Lesson Structure | Structured | Đã bắt đầu ở mức scope nghiệp vụ |
 
 ## 4. Quyết định đã chốt
 
@@ -51,6 +52,7 @@ Tài liệu liên quan:
 - [02. Bóc tách theo chiều dọc](./02_vertical-estimation.md)
 - [03. Bóc tách theo chiều ngang](./03_horizontal-delivery-breakdown.md)
 - [04. Ma trận estimate kết hợp](./04_hybrid-estimation-matrix.md)
+- [Details index](./details/README.md)
 
 ### Decision 02. Chọn `Assignment & Assessment` là phần bóc sâu đầu tiên
 
@@ -67,6 +69,15 @@ Phạm vi dự kiến sẽ bóc tiếp:
 - Writing submission
 - Speaking submission
 - File assignment / bài tập nộp file
+
+### Decision 03. Chuẩn hóa cấu trúc tài liệu chi tiết
+
+Kết luận:
+
+- Các file chi tiết hoàn chỉnh sẽ không giữ mục `Bước tiếp theo`.
+- Các file chi tiết hoàn chỉnh sẽ không giữ mục `Khuyến nghị`.
+- Hướng xử lý tiếp theo sẽ được theo dõi tập trung ở file tracking này.
+- Mục tiêu là giữ tài liệu chi tiết gọn, mạch lạc và ít lặp lại.
 
 ## 5. Danh sách bước tiếp theo
 
@@ -86,7 +97,7 @@ Output dự kiến:
 
 Tài liệu liên quan:
 
-- [Assignment & Assessment scope](./details/06_assignment-assessment-scope.md)
+- [Assignment & Assessment scope](./details/assignment-assessment/06_scope.md)
 
 ### Step 2. Bóc module con của Assignment & Assessment
 
@@ -103,8 +114,8 @@ Output dự kiến:
 
 Tài liệu liên quan:
 
-- [Assignment & Assessment scope](./details/06_assignment-assessment-scope.md)
-- [Assignment & Assessment modules](./details/07_assignment-assessment-modules.md)
+- [Assignment & Assessment scope](./details/assignment-assessment/06_scope.md)
+- [Assignment & Assessment modules](./details/assignment-assessment/07_modules.md)
 
 ### Step 3. Bóc task theo Design / Frontend / Backend / Testing
 
@@ -121,7 +132,7 @@ Output dự kiến:
 
 Tài liệu liên quan:
 
-- [Assignment & Assessment hybrid breakdown](./details/08_assignment-assessment-hybrid-breakdown.md)
+- [Assignment & Assessment hybrid breakdown](./details/assignment-assessment/08_hybrid-breakdown.md)
 
 ### Step 4. Gán effort sơ bộ
 
@@ -138,11 +149,11 @@ Output dự kiến:
 
 Tài liệu liên quan:
 
-- [Assignment & Assessment initial estimate](./details/09_assignment-assessment-initial-estimate.md)
+- [Assignment & Assessment initial estimate](./details/assignment-assessment/09_initial-estimate.md)
 
 ### Step 5. Mở rộng sang các vertical khác
 
-Trạng thái: `Ready to start`
+Trạng thái: `In progress`
 
 Mục tiêu:
 
@@ -151,6 +162,10 @@ Mục tiêu:
   - Progress & Dashboard
   - User / Role / Permission
   - Notification / Integration / Platform
+
+Tài liệu liên quan:
+
+- [Course / Class / Lesson scope](./details/course-class-lesson/10_scope.md)
 
 ## 6. Thứ tự bóc tách khuyến nghị
 
@@ -167,6 +182,7 @@ Sau mỗi vòng thảo luận:
 - Cập nhật trạng thái của bước hiện tại.
 - Thêm kết luận nếu có thay đổi.
 - Link sang file chi tiết đã tạo.
+- Ghi các quy ước trình bày mới để tránh lặp lại trong từng file chi tiết.
 
 ## 8. Bước kế tiếp ngay bây giờ
 
@@ -179,5 +195,8 @@ Bắt đầu với:
 ## 9. Quy ước cấu trúc file
 
 - Các file tổng quan giữ ở root của `estimate-lms`.
-- Các file bóc sâu theo module giữ trong folder `details`.
+- Các file bóc sâu giữ trong folder `details`.
+- Trong `details`, mỗi vertical lớn có một folder riêng.
 - File mới nên được đặt tên theo thứ tự tăng dần để dễ theo dõi tiến trình.
+- Các file chi tiết hoàn chỉnh không để mục `Bước tiếp theo`.
+- Các file chi tiết hoàn chỉnh không để mục `Khuyến nghị`.

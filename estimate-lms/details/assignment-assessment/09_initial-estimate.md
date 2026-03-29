@@ -228,5 +228,5 @@ Khuyến nghị:
 
 Tài liệu liên quan:
 
-- [Assignment & Assessment hybrid breakdown](./08_assignment-assessment-hybrid-breakdown.md)
-- [Tracking and next steps](../00_tracking-and-next-steps.md)
+- [Assignment & Assessment hybrid breakdown](./08_hybrid-breakdown.md)
+- [Tracking and next steps](../../00_tracking-and-next-steps.md)

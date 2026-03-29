@@ -15,14 +15,15 @@ Bộ tài liệu này dùng để bóc tách khối lượng công việc phát 
 5. Đọc [Ma trận estimate kết hợp](./04_hybrid-estimation-matrix.md) để quy đổi thành effort thực tế.
 6. Đọc [Nguyên tắc estimate](./05_estimation-guidelines.md) trước khi chốt man-month và giá.
 7. Khi bóc sâu từng scope, xem trong folder [details](./details/README.md).
+8. Trong `details`, mỗi vertical lớn sẽ có một folder riêng để dễ mở rộng và theo dõi.
 
 ## Cấu trúc thư mục
 
 - `estimate-lms/`
   - Các file khung, nguyên tắc và tracking tổng
 - `estimate-lms/details/`
-  - Các file bóc sâu theo từng scope/module
-  - Mỗi scope nên có một file riêng để dễ theo dõi và estimate
+  - Các folder bóc sâu theo từng vertical
+  - Mỗi vertical có các file theo tiến trình `scope -> modules -> hybrid -> estimate`
 
 ## Kết luận làm việc
 
