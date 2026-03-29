@@ -16,6 +16,7 @@ Bộ tài liệu này dùng để bóc tách khối lượng công việc phát 
 6. Đọc [Nguyên tắc estimate](./05_estimation-guidelines.md) trước khi chốt man-month và giá.
 7. Khi bóc sâu từng scope, xem trong folder [details](./details/README.md).
 8. Trong `details`, mỗi vertical lớn sẽ có một folder riêng để dễ mở rộng và theo dõi.
+9. Khi cần pitch nội bộ hoặc nhìn nhanh effort tổng, xem [LMS estimation summary](./90_lms-estimation-summary.md).
 
 ## Cấu trúc thư mục
 

@@ -37,6 +37,7 @@ Tài liệu này là điểm bắt đầu để BA, PM và team delivery cùng n
 | Bóc chi tiết Learning Progress & Dashboard | Estimated | Đã có scope, modules, hybrid breakdown và estimate sơ bộ |
 | Bóc chi tiết User / Role / Permission | Estimated | Đã có scope, modules, hybrid breakdown và estimate sơ bộ |
 | Bóc chi tiết Notification / Integration / Shared Platform | Estimated | Đã có scope, modules, hybrid breakdown và estimate sơ bộ |
+| Tổng hợp estimate để pitch nội bộ | Done | Đã có summary tổng hợp effort, timeline tham chiếu và link chi tiết |
 
 ## 4. Quyết định đã chốt
 
@@ -184,6 +185,7 @@ Tài liệu liên quan:
 - [Notification / Integration / Shared Platform modules](./details/notification-integration-shared-platform/23_modules.md)
 - [Notification / Integration / Shared Platform hybrid breakdown](./details/notification-integration-shared-platform/24_hybrid-breakdown.md)
 - [Notification / Integration / Shared Platform initial estimate](./details/notification-integration-shared-platform/25_initial-estimate.md)
+- [LMS estimation summary](./90_lms-estimation-summary.md)
 
 ## 6. Thứ tự bóc tách khuyến nghị
 
