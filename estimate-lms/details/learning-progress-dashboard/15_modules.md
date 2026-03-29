@@ -236,7 +236,7 @@ Các module liên quan trực tiếp:
 Đã bóc `Learning Progress & Dashboard` thành 8 module con đủ rõ để sang bước breakdown theo discipline.
 
 Kết luận chính:
-
+ 
 - Cần tách rõ `data aggregation`, `calculation engine`, `dashboard UI`, `alert engine`.
 - `Progress Calculation Engine` là module trung tâm của vertical này.
 - `Drill-down & Reporting View` là phần dễ bị underestimate nếu chỉ nhìn dashboard ở mức giao diện.

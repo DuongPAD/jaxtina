@@ -35,6 +35,7 @@ Tài liệu này là điểm bắt đầu để BA, PM và team delivery cùng n
 | Gán effort sơ bộ cho Assignment & Assessment | Estimated | Đã có estimate sơ bộ theo module x discipline |
 | Bóc chi tiết Course / Class / Lesson Structure | Estimated | Đã có scope, modules, hybrid breakdown và estimate sơ bộ |
 | Bóc chi tiết Learning Progress & Dashboard | Estimated | Đã có scope, modules, hybrid breakdown và estimate sơ bộ |
+| Bóc chi tiết User / Role / Permission | Estimated | Đã có scope, modules, hybrid breakdown và estimate sơ bộ |
 
 ## 4. Quyết định đã chốt
 
@@ -174,6 +175,10 @@ Tài liệu liên quan:
 - [Learning Progress & Dashboard modules](./details/learning-progress-dashboard/15_modules.md)
 - [Learning Progress & Dashboard hybrid breakdown](./details/learning-progress-dashboard/16_hybrid-breakdown.md)
 - [Learning Progress & Dashboard initial estimate](./details/learning-progress-dashboard/17_initial-estimate.md)
+- [User / Role / Permission scope](./details/user-role-permission/18_scope.md)
+- [User / Role / Permission modules](./details/user-role-permission/19_modules.md)
+- [User / Role / Permission hybrid breakdown](./details/user-role-permission/20_hybrid-breakdown.md)
+- [User / Role / Permission initial estimate](./details/user-role-permission/21_initial-estimate.md)
 
 ## 6. Thứ tự bóc tách khuyến nghị
 
