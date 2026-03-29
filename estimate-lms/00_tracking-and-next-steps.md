@@ -36,6 +36,7 @@ Tài liệu này là điểm bắt đầu để BA, PM và team delivery cùng n
 | Bóc chi tiết Course / Class / Lesson Structure | Estimated | Đã có scope, modules, hybrid breakdown và estimate sơ bộ |
 | Bóc chi tiết Learning Progress & Dashboard | Estimated | Đã có scope, modules, hybrid breakdown và estimate sơ bộ |
 | Bóc chi tiết User / Role / Permission | Estimated | Đã có scope, modules, hybrid breakdown và estimate sơ bộ |
+| Bóc chi tiết Notification / Integration / Shared Platform | Estimated | Đã có scope, modules, hybrid breakdown và estimate sơ bộ |
 
 ## 4. Quyết định đã chốt
 
@@ -179,6 +180,10 @@ Tài liệu liên quan:
 - [User / Role / Permission modules](./details/user-role-permission/19_modules.md)
 - [User / Role / Permission hybrid breakdown](./details/user-role-permission/20_hybrid-breakdown.md)
 - [User / Role / Permission initial estimate](./details/user-role-permission/21_initial-estimate.md)
+- [Notification / Integration / Shared Platform scope](./details/notification-integration-shared-platform/22_scope.md)
+- [Notification / Integration / Shared Platform modules](./details/notification-integration-shared-platform/23_modules.md)
+- [Notification / Integration / Shared Platform hybrid breakdown](./details/notification-integration-shared-platform/24_hybrid-breakdown.md)
+- [Notification / Integration / Shared Platform initial estimate](./details/notification-integration-shared-platform/25_initial-estimate.md)
 
 ## 6. Thứ tự bóc tách khuyến nghị
 

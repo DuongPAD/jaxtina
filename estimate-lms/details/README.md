@@ -20,3 +20,4 @@ Folder này chứa các tài liệu bóc tách chi tiết theo từng vertical h
 - [Course / Class / Lesson Structure](./course-class-lesson/README.md)
 - [Learning Progress & Dashboard](./learning-progress-dashboard/README.md)
 - [User / Role / Permission](./user-role-permission/README.md)
+- [Notification / Integration / Shared Platform](./notification-integration-shared-platform/README.md)
