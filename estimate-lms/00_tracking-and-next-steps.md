@@ -33,7 +33,7 @@ Tài liệu này là điểm bắt đầu để BA, PM và team delivery cùng n
 | Chọn module ưu tiên bóc sâu đầu tiên | Done | Chọn `Assignment & Assessment` |
 | Bóc chi tiết Assignment & Assessment | Ready for estimation | Đã có scope nghiệp vụ và module con/epic |
 | Gán effort sơ bộ cho Assignment & Assessment | Estimated | Đã có estimate sơ bộ theo module x discipline |
-| Bóc chi tiết Course / Class / Lesson Structure | Structured | Đã bắt đầu ở mức scope nghiệp vụ |
+| Bóc chi tiết Course / Class / Lesson Structure | Estimated | Đã có scope, modules, hybrid breakdown và estimate sơ bộ |
 
 ## 4. Quyết định đã chốt
 
@@ -166,6 +166,9 @@ Mục tiêu:
 Tài liệu liên quan:
 
 - [Course / Class / Lesson scope](./details/course-class-lesson/10_scope.md)
+- [Course / Class / Lesson modules](./details/course-class-lesson/11_modules.md)
+- [Course / Class / Lesson hybrid breakdown](./details/course-class-lesson/12_hybrid-breakdown.md)
+- [Course / Class / Lesson initial estimate](./details/course-class-lesson/13_initial-estimate.md)
 
 ## 6. Thứ tự bóc tách khuyến nghị
 
